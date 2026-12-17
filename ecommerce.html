@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SHOE HUB - Cute, comfortable, and affordable shoes and sandals for girls and boys.">
+  <title>SHOE HUB | SHOES & SANDLES</title>
+
+  <!-- Google Fonts: Poppins for clean and modern typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==================== HEADER & NAVBAR ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Store Brand Logo -->
+      <a href="#home" class="logo">
+        <i class="fa-solid fa-shoe-prints"></i>
+        <span>SHOE HUB</span>
+      </a>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <!-- Navigation Links -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-item active">Home</a>
+        <a href="#products" class="nav-item">Products</a>
+        <a href="#about" class="nav-item">About Us</a>
+        <a href="#contact" class="nav-item">Contact</a>
+        <button class="cart-btn" id="cartBtn" aria-label="View shopping cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span>Cart</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== 1. HOME SECTION ==================== -->
+  <section class="home" id="home">
+    <div class="home-container">
+      <div class="home-content">
+        <div class="home-badge">
+          <i class="fa-solid fa-heart"></i> Cute & Comfort Footwear
+        </div>
+        <h1 class="hero-title">
+          <span>Step Into Joy With Every Walk</span>
+          <span class="hero-shoe-badge" title="SHOE HUB Collection" aria-hidden="true">
+            <svg class="cute-shoe-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="shoePinkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#ff6b81" />
+                  <stop offset="100%" stop-color="#ff8da1" />
+                </linearGradient>
+                <linearGradient id="shoeBlueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#4a90e2" />
+                  <stop offset="100%" stop-color="#6ba4ec" />
+                </linearGradient>
+              </defs>
+              <path d="M8 30 C8 21 13 13 22 13 C26 13 29 16 32 20 L38 23 C42 24.5 44 28 44 32 C44 36 41 37 36 37 L11 37 C9.3 37 8 35.7 8 34 Z" fill="url(#shoePinkGrad)" />
+              <path d="M8 30 C8 23 11 17 17 14 C15 20 15 29 17 37 L11 37 C9.3 37 8 35.7 8 34 Z" fill="url(#shoeBlueGrad)" opacity="0.85" />
+              <path d="M21 16 L29 23" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+              <path d="M24 14 L32 21" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+              <circle cx="19" cy="24" r="2.5" fill="#ffffff" />
+              <rect x="6" y="34" width="38" height="6" rx="3" fill="#ffffff" stroke="#4a90e2" stroke-width="1.8" />
+              <path d="M39 10 L40 13 L43 14 L40 15 L39 18 L38 15 L35 14 L38 13 Z" fill="#ffb703" />
+            </svg>
+          </span>
+        </h1>
+        <div class="hero-tagline">
+          <span class="tagline-badge">
+            <span class="tag-word">Walk</span>
+            <span class="tag-dot">•</span>
+            <span class="tag-word">Play</span>
+            <span class="tag-dot">•</span>
+            <span class="tag-word">Shine</span>
+          </span>
+        </div>
+        <p>
+          Discover adorable, durable, and comfortable shoes and sandals specially designed for girls and boys. 
+          Perfect for everyday adventures!
+        </p>
+        <div class="home-actions">
+          <a href="#products" class="btn btn-primary">
+            <i class="fa-solid fa-bag-shopping"></i> Explore Products
+          </a>
+          <a href="#about" class="btn btn-outline">
+            <i class="fa-solid fa-circle-info"></i> Learn More
+          </a>
+        </div>
+
+        <!-- Quick Feature Badges -->
+        <div class="home-features">
+          <div class="feature-item">
+            <i class="fa-solid fa-truck-fast"></i>
+            <span>Fast Delivery</span>
+          </div>
+          <div class="feature-item">
+            <i class="fa-solid fa-shield-heart"></i>
+            <span>Soft & Safe Fit</span>
+          </div>
+          <div class="feature-item">
+            <i class="fa-solid fa-tag"></i>
+            <span>Friendly Price</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="home-image-wrapper">
+        <img 
+          src="https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800&auto=format&fit=crop&q=80" 
+          alt="Kids Shoes and Sandals Collection" 
+          class="home-hero-img"
+        >
+        <div class="hero-floating-card">
+          <div class="card-icon"><i class="fa-solid fa-star"></i></div>
+          <div class="card-text">
+            <strong>100% Quality</strong>
+            <span>Loved by parents & kids</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 2. PRODUCTS SECTION ==================== -->
+  <section class="products" id="products">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="sub-heading">Featured Collection</span>
+        <h2>Our Shoes & Sandals</h2>
+        <p>Handpicked comfortable footwear designed for active girls and boys</p>
+      </div>
+
+      <!-- Category Filter Buttons -->
+      <div class="category-filters" id="categoryFilters">
+        <button class="filter-btn active" data-filter="all">
+          <i class="fa-solid fa-border-all"></i> All
+        </button>
+        <button class="filter-btn" data-filter="girls">
+          <i class="fa-solid fa-venus"></i> Girls
+        </button>
+        <button class="filter-btn" data-filter="boys">
+          <i class="fa-solid fa-mars"></i> Boys
+        </button>
+        <button class="filter-btn" data-filter="shoes">
+          <i class="fa-solid fa-shoe-prints"></i> Shoes
+        </button>
+        <button class="filter-btn" data-filter="sandals">
+          <i class="fa-solid fa-sun"></i> Sandals
+        </button>
+      </div>
+
+      <!-- 24 Product Cards Grid (12 Girls + 12 Boys) -->
+      <div class="product-grid" id="productGrid">
+
+        <!-- ===== GIRLS SECTION (1 to 12) ===== -->
+
+        <!-- 1. Girls Sneakers -->
+        <div class="product-card" data-gender="girls" data-type="shoes">
+          <div class="product-image">
+            <span class="product-tag girls-tag">Girls</span>
+            <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&auto=format&fit=crop&q=80" alt="Girls Sneakers" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Girls Footwear</span>
+            <h3 class="product-name">Girls Sneakers</h3>
+            <p class="product-desc">Pastel, lightweight sneakers with breathable mesh and soft cushioned soles.</p>
+            <div class="product-price-row">
+              <span class="product-price">9,437PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Girls Sneakers" data-price="9,437PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Girls Sneakers" data-price="9,437PKR" aria-label="Add Girls Sneakers to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Girls Sandals -->
+        <div class="product-card" data-gender="girls" data-type="sandals">
+          <div class="product-image">
+            <span class="product-tag girls-tag">Girls</span>
+            <img src="https://images.unsplash.com/photo-1603808033192-082d6919d3e1?w=600&auto=format&fit=crop&q=80" alt="Girls Sandals" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Girls Footwear</span>
+            <h3 class="product-name">Girls Sandals</h3>
+            <p class="product-desc">Charming open-toe strap sandals with soft flexible footbeds for sunny days.</p>
+            <div class="product-price-row">
+              <span class="product-price">7,217PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Girls Sandals" data-price="7,217PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Girls Sandals" data-price="7,217PKR" aria-label="Add Girls Sandals to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Girls Flats -->
+        <div class="product-card" data-gender="girls" data-type="shoes">
+          <div class="product-image">
+            <span class="product-tag girls-tag">Girls</span>
+            <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600&auto=format&fit=crop&q=80" alt="Girls Flats" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Girls Footwear</span>
+            <h3 class="product-name">Girls Flats</h3>
+            <p class="product-desc">Classic ballerina style slip-on flats with cute bow accent and anti-slip sole.</p>
+            <div class="product-price-row">
+              <span class="product-price">8,100PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 4.7</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Girls Flats" data-price="8,100PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Girls Flats" data-price="8,100PKR" aria-label="Add Girls Flats to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Girls Casual Shoes -->
+        <div class="product-card" data-gender="girls" data-type="shoes">
+          <div class="product-image">
+            <span class="product-tag girls-tag">Girls</span>
+            <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=600&auto=format&fit=crop&q=80" alt="Girls Casual Shoes" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Girls Footwear</span>
+            <h3 class="product-name">Girls Casual Shoes</h3>
+            <p class="product-desc">Easy-to-wear everyday canvas shoes with gentle cushioning and durable stitching.</p>
+            <div class="product-price-row">
+              <span class="product-price">8,600PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Girls Casual Shoes" data-price="8,600PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Girls Casual Shoes" data-price="8,600PKR" aria-label="Add Girls Casual Shoes to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Girls Sports Shoes -->
+        <div class="product-card" data-gender="girls" data-type="shoes">
+          <div class="product-image">
+            <span class="product-tag girls-tag">Girls</span>
+            <img src="https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?w=600&auto=format&fit=crop&q=80" alt="Girls Sports Shoes" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Girls Footwear</span>
+            <h3 class="product-name">Girls Sports Shoes</h3>
+            <p class="product-desc">High-energy athletic running shoes with superior arch support and shock absorption.</p>
+            <div class="product-price-row">
+              <span class="product-price">10,550PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 5.0</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Girls Sports Shoes" data-price="10,550PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Girls Sports Shoes" data-price="10,550PKR" aria-label="Add Girls Sports Shoes to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Girls Party Shoes -->
+        <div class="product-card" data-gender="girls" data-type="shoes">
+          <div class="product-image">
+            <span class="product-tag girls-tag">Girls</span>
+            <img src="https://images.unsplash.com/photo-1535043934128-cf0b28d52f95?w=600&auto=format&fit=crop&q=80" alt="Girls Party Shoes" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Girls Footwear</span>
+            <h3 class="product-name">Girls Party Shoes</h3>
+            <p class="product-desc">Sparkling and elegant occasion shoes that make every celebration magical.</p>
+            <div class="product-price-row">
+              <span class="product-price">9,992PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Girls Party Shoes" data-price="9,992PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Girls Party Shoes" data-price="9,992PKR" aria-label="Add Girls Party Shoes to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. Girls Mary Jane Shoes -->
+        <div class="product-card" data-gender="girls" data-type="shoes">
+          <div class="product-image">
+            <span class="product-tag girls-tag">Girls</span>
+            <img src="https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?w=600&auto=format&fit=crop&q=80" alt="Girls Mary Jane Shoes" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Girls Footwear</span>
+            <h3 class="product-name">Girls Mary Jane Shoes</h3>
+            <p class="product-desc">Sweet retro strap Mary Janes featuring glossy finish and cushioned inner sole.</p>
+            <div class="product-price-row">
+              <span class="product-price">8,950PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Girls Mary Jane Shoes" data-price="8,950PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Girls Mary Jane Shoes" data-price="8,950PKR" aria-label="Add Girls Mary Jane Shoes to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. Girls Glitter Sandals -->
+        <div class="product-card" data-gender="girls" data-type="sandals">
+          <div class="product-image">
+            <span class="product-tag girls-tag">Girls</span>
+            <img src="https://images.unsplash.com/photo-1562273138-f46be4ebdf33?w=600&auto=format&fit=crop&q=80" alt="Girls Glitter Sandals" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Girls Footwear</span>
+            <h3 class="product-name">Girls Glitter Sandals</h3>
+            <p class="product-desc">Shimmering glitter strap sandals with secure buckle and lightweight base.</p>
+            <div class="product-price-row">
+              <span class="product-price">7,650PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Girls Glitter Sandals" data-price="7,650PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Girls Glitter Sandals" data-price="7,650PKR" aria-label="Add Girls Glitter Sandals to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. Girls School Shoes -->
+        <div class="product-card" data-gender="girls" data-type="shoes">
+          <div class="product-image">
+            <span class="product-tag girls-tag">Girls</span>
+            <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?w=600&auto=format&fit=crop&q=80" alt="Girls School Shoes" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Girls Footwear</span>
+            <h3 class="product-name">Girls School Shoes</h3>
+            <p class="product-desc">Formal and durable black school shoes with easy hook-and-loop velcro strap.</p>
+            <div class="product-price-row">
+              <span class="product-price">7,800PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 4.7</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Girls School Shoes" data-price="7,800PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Girls School Shoes" data-price="7,800PKR" aria-label="Add Girls School Shoes to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10. Girls Slip-On Shoes -->
+        <div class="product-card" data-gender="girls" data-type="shoes">
+          <div class="product-image">
+            <span class="product-tag girls-tag">Girls</span>
+            <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=600&auto=format&fit=crop&q=80" alt="Girls Slip-On Shoes" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Girls Footwear</span>
+            <h3 class="product-name">Girls Slip-On Shoes</h3>
+            <p class="product-desc">Comfy elastic slip-on shoes with playful pastel patterns for quick outings.</p>
+            <div class="product-price-row">
+              <span class="product-price">6,950PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Girls Slip-On Shoes" data-price="6,950PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Girls Slip-On Shoes" data-price="6,950PKR" aria-label="Add Girls Slip-On Shoes to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 11. Girls Summer Sandals -->
+        <div class="product-card" data-gender="girls" data-type="sandals">
+          <div class="product-image">
+            <span class="product-tag girls-tag">Girls</span>
+            <img src="https://images.unsplash.com/photo-1511556532299-8f662fc26c06?w=600&auto=format&fit=crop&q=80" alt="Girls Summer Sandals" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Girls Footwear</span>
+            <h3 class="product-name">Girls Summer Sandals</h3>
+            <p class="product-desc">Breezy floral summer sandals with ergonomic anti-slip rubber traction.</p>
+            <div class="product-price-row">
+              <span class="product-price">7,400PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Girls Summer Sandals" data-price="7,400PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Girls Summer Sandals" data-price="7,400PKR" aria-label="Add Girls Summer Sandals to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 12. Girls Fashion Sneakers -->
+        <div class="product-card" data-gender="girls" data-type="shoes">
+          <div class="product-image">
+            <span class="product-tag girls-tag">Girls</span>
+            <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=600&auto=format&fit=crop&q=80" alt="Girls Fashion Sneakers" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Girls Footwear</span>
+            <h3 class="product-name">Girls Fashion Sneakers</h3>
+            <p class="product-desc">Trendy chunky platform sneakers with iridescent accents and padded collar.</p>
+            <div class="product-price-row">
+              <span class="product-price">10,200PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 5.0</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Girls Fashion Sneakers" data-price="10,200PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Girls Fashion Sneakers" data-price="10,200PKR" aria-label="Add Girls Fashion Sneakers to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== BOYS SECTION (13 to 24) ===== -->
+
+        <!-- 13. Boys Sneakers -->
+        <div class="product-card" data-gender="boys" data-type="shoes">
+          <div class="product-image">
+            <span class="product-tag boys-tag">Boys</span>
+            <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?w=600&auto=format&fit=crop&q=80" alt="Boys Sneakers" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Boys Footwear</span>
+            <h3 class="product-name">Boys Sneakers</h3>
+            <p class="product-desc">Cool streetwear sneakers built with durable rubber grip and padded ankle collar.</p>
+            <div class="product-price-row">
+              <span class="product-price">9,715PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Boys Sneakers" data-price="9,715PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Boys Sneakers" data-price="9,715PKR" aria-label="Add Boys Sneakers to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 14. Boys Sandals -->
+        <div class="product-card" data-gender="boys" data-type="sandals">
+          <div class="product-image">
+            <span class="product-tag boys-tag">Boys</span>
+            <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=600&auto=format&fit=crop&q=80" alt="Boys Sandals" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Boys Footwear</span>
+            <h3 class="product-name">Boys Sandals</h3>
+            <p class="product-desc">Comfortable adventure sandals with secure hook-and-loop adjustable straps.</p>
+            <div class="product-price-row">
+              <span class="product-price">7,495PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 4.7</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Boys Sandals" data-price="7,495PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Boys Sandals" data-price="7,495PKR" aria-label="Add Boys Sandals to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 15. Boys Casual Shoes -->
+        <div class="product-card" data-gender="boys" data-type="shoes">
+          <div class="product-image">
+            <span class="product-tag boys-tag">Boys</span>
+            <img src="https://images.unsplash.com/photo-1562183241-b937e95585b6?w=600&auto=format&fit=crop&q=80" alt="Boys Casual Shoes" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Boys Footwear</span>
+            <h3 class="product-name">Boys Casual Shoes</h3>
+            <p class="product-desc">Smart and relaxed casual slip-on shoes for school outings and family get-togethers.</p>
+            <div class="product-price-row">
+              <span class="product-price">8,882PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Boys Casual Shoes" data-price="8,882PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Boys Casual Shoes" data-price="8,882PKR" aria-label="Add Boys Casual Shoes to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 16. Boys Sports Shoes -->
+        <div class="product-card" data-gender="boys" data-type="shoes">
+          <div class="product-image">
+            <span class="product-tag boys-tag">Boys</span>
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=80" alt="Boys Sports Shoes" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Boys Footwear</span>
+            <h3 class="product-name">Boys Sports Shoes</h3>
+            <p class="product-desc">Engineered for speed and playtime with dynamic bounce response and traction.</p>
+            <div class="product-price-row">
+              <span class="product-price">10,825PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 5.0</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Boys Sports Shoes" data-price="10,825PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Boys Sports Shoes" data-price="10,825PKR" aria-label="Add Boys Sports Shoes to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 17. Boys Formal Shoes -->
+        <div class="product-card" data-gender="boys" data-type="shoes">
+          <div class="product-image">
+            <span class="product-tag boys-tag">Boys</span>
+            <img src="https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=600&auto=format&fit=crop&q=80" alt="Boys Formal Shoes" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Boys Footwear</span>
+            <h3 class="product-name">Boys Formal Shoes</h3>
+            <p class="product-desc">Polished, handsome oxford shoes tailored for formal ceremonies and school events.</p>
+            <div class="product-price-row">
+              <span class="product-price">10,270PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Boys Formal Shoes" data-price="10,270PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Boys Formal Shoes" data-price="10,270PKR" aria-label="Add Boys Formal Shoes to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 18. Boys Boots -->
+        <div class="product-card" data-gender="boys" data-type="shoes">
+          <div class="product-image">
+            <span class="product-tag boys-tag">Boys</span>
+            <img src="https://images.unsplash.com/photo-1520639888713-7851133b1ed0?w=600&auto=format&fit=crop&q=80" alt="Boys Boots" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Boys Footwear</span>
+            <h3 class="product-name">Boys Boots</h3>
+            <p class="product-desc">Rugged, weather-resistant ankle boots with deep tread soles for maximum grip.</p>
+            <div class="product-price-row">
+              <span class="product-price">11,657PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Boys Boots" data-price="11,657PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Boys Boots" data-price="11,657PKR" aria-label="Add Boys Boots to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 19. Boys School Shoes -->
+        <div class="product-card" data-gender="boys" data-type="shoes">
+          <div class="product-image">
+            <span class="product-tag boys-tag">Boys</span>
+            <img src="https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=600&auto=format&fit=crop&q=80" alt="Boys School Shoes" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Boys Footwear</span>
+            <h3 class="product-name">Boys School Shoes</h3>
+            <p class="product-desc">Sturdy scuff-resistant black leather uniform shoes with flexible rubber soles.</p>
+            <div class="product-price-row">
+              <span class="product-price">7,990PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Boys School Shoes" data-price="7,990PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Boys School Shoes" data-price="7,990PKR" aria-label="Add Boys School Shoes to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 20. Boys Velcro Shoes -->
+        <div class="product-card" data-gender="boys" data-type="shoes">
+          <div class="product-image">
+            <span class="product-tag boys-tag">Boys</span>
+            <img src="https://images.unsplash.com/photo-1575537302964-96cd47c06b1b?w=600&auto=format&fit=crop&q=80" alt="Boys Velcro Shoes" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Boys Footwear</span>
+            <h3 class="product-name">Boys Velcro Shoes</h3>
+            <p class="product-desc">Quick double-strap velcro trainers built for fast morning routines and active play.</p>
+            <div class="product-price-row">
+              <span class="product-price">8,450PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Boys Velcro Shoes" data-price="8,450PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Boys Velcro Shoes" data-price="8,450PKR" aria-label="Add Boys Velcro Shoes to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 21. Boys Summer Sandals -->
+        <div class="product-card" data-gender="boys" data-type="sandals">
+          <div class="product-image">
+            <span class="product-tag boys-tag">Boys</span>
+            <img src="https://images.unsplash.com/photo-1603487742131-4160ec999306?w=600&auto=format&fit=crop&q=80" alt="Boys Summer Sandals" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Boys Footwear</span>
+            <h3 class="product-name">Boys Summer Sandals</h3>
+            <p class="product-desc">Water-ready breathable outdoor sandals with toe guard and cushioned footbed.</p>
+            <div class="product-price-row">
+              <span class="product-price">7,100PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 4.7</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Boys Summer Sandals" data-price="7,100PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Boys Summer Sandals" data-price="7,100PKR" aria-label="Add Boys Summer Sandals to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 22. Boys Casual Sneakers -->
+        <div class="product-card" data-gender="boys" data-type="shoes">
+          <div class="product-image">
+            <span class="product-tag boys-tag">Boys</span>
+            <img src="https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=600&auto=format&fit=crop&q=80" alt="Boys Casual Sneakers" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Boys Footwear</span>
+            <h3 class="product-name">Boys Casual Sneakers</h3>
+            <p class="product-desc">Modern low-top canvas sneakers with reinforced toe cap and contrast laces.</p>
+            <div class="product-price-row">
+              <span class="product-price">8,750PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Boys Casual Sneakers" data-price="8,750PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Boys Casual Sneakers" data-price="8,750PKR" aria-label="Add Boys Casual Sneakers to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 23. Boys Running Shoes -->
+        <div class="product-card" data-gender="boys" data-type="shoes">
+          <div class="product-image">
+            <span class="product-tag boys-tag">Boys</span>
+            <img src="https://images.unsplash.com/photo-1581605405669-fcdf81165afa?w=600&auto=format&fit=crop&q=80" alt="Boys Running Shoes" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Boys Footwear</span>
+            <h3 class="product-name">Boys Running Shoes</h3>
+            <p class="product-desc">Ultra-lightweight mesh runners with shock-absorbing soles for sports day.</p>
+            <div class="product-price-row">
+              <span class="product-price">10,400PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 5.0</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Boys Running Shoes" data-price="10,400PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Boys Running Shoes" data-price="10,400PKR" aria-label="Add Boys Running Shoes to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 24. Boys Casual Sandals -->
+        <div class="product-card" data-gender="boys" data-type="sandals">
+          <div class="product-image">
+            <span class="product-tag boys-tag">Boys</span>
+            <img src="https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?w=600&auto=format&fit=crop&q=80" alt="Boys Casual Sandals" loading="lazy">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Boys Footwear</span>
+            <h3 class="product-name">Boys Casual Sandals</h3>
+            <p class="product-desc">Durable two-strap slide sandals with contoured footbeds for casual weekends.</p>
+            <div class="product-price-row">
+              <span class="product-price">6,800PKR</span>
+              <span class="product-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-buy" data-name="Boys Casual Sandals" data-price="6,800PKR">
+                <i class="fa-solid fa-bolt"></i> Buy Now
+              </button>
+              <button class="btn btn-cart" data-name="Boys Casual Sandals" data-price="6,800PKR" aria-label="Add Boys Casual Sandals to cart">
+                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. ABOUT US SECTION ==================== -->
+  <section class="about" id="about">
+    <div class="section-container">
+      <div class="about-grid">
+        <div class="about-image-wrapper">
+          <img 
+            src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=700&auto=format&fit=crop&q=80" 
+            alt="About SHOE HUB Kids Store" 
+            class="about-img"
+          >
+          <div class="about-experience-badge">
+            <span class="badge-num">100%</span>
+            <span class="badge-text">Comfort Guaranteed</span>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="sub-heading">About SHOE HUB</span>
+          <h2>Crafted With Care for Little Feet & Big Journeys</h2>
+          <p>
+            At SHOE HUB, we believe every child deserves footwear that combines cheerful design, unmatched durability, and all-day comfort. 
+            Whether taking their first confident steps at school, running on the playground, or dressing up for a family celebration, our shoes and sandals keep kids smiling.
+          </p>
+          <p>
+            We carefully select gentle, breathable materials with ergonomic foot support so parents can shop with peace of mind.
+          </p>
+
+          <!-- Why Choose Us Grid -->
+          <div class="about-perks">
+            <div class="perk-card">
+              <div class="perk-icon"><i class="fa-solid fa-feather-pointed"></i></div>
+              <div>
+                <h4>Light & Soft</h4>
+                <p>Gentle on growing feet with flexible soles.</p>
+              </div>
+            </div>
+
+            <div class="perk-card">
+              <div class="perk-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <div>
+                <h4>Durable & Safe</h4>
+                <p>Non-slip bottoms designed for active play.</p>
+              </div>
+            </div>
+
+            <div class="perk-card">
+              <div class="perk-icon"><i class="fa-solid fa-wallet"></i></div>
+              <div>
+                <h4>Affordable Value</h4>
+                <p>Fair pricing suitable for budget-conscious families.</p>
+              </div>
+            </div>
+
+            <div class="perk-card">
+              <div class="perk-icon"><i class="fa-solid fa-arrows-rotate"></i></div>
+              <div>
+                <h4>Hassle-Free Returns</h4>
+                <p>Easy size exchange within 30 days.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- ==================== 4. CONTACT SECTION ==================== -->
+<section class="contact" id="contact">
+  <div class="section-container">
+
+    <div class="section-header">
+      <span class="sub-heading">Get in Touch</span>
+      <h2>We'd Love to Hear From You</h2>
+      <p>Have questions about sizing, orders, or styling advice? Reach out anytime!</p>
+    </div>
+
+    <div class="contact-grid">
+
+      <!-- ================= CONTACT INFORMATION ================= -->
+      <div class="contact-info-panel">
+
+        <div class="info-card">
+          <div class="info-icon">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <div class="info-details">
+            <h4>Store Location</h4>
+            <p>Lahore, Pakistan</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <div class="info-details">
+            <h4>Phone Support</h4>
+            <p>+923234961338</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <div class="info-details">
+            <h4>Email Address</h4>
+            <p>hiraimranbutt3@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">
+            <i class="fa-solid fa-clock"></i>
+          </div>
+          <div class="info-details">
+            <h4>Opening Hours</h4>
+            <p>Mon - Sat: 9:00 AM - 7:00 PM</p>
+          </div>
+        </div>
+
+      </div>
+
+
+      <!-- ================= CONTACT FORM ================= -->
+      <div class="contact-form-panel">
+
+        <form
+          id="contactForm"
+          class="contact-form"
+          action="https://api.web3forms.com/submit"
+          method="POST">
+
+          <input
+            type="hidden"
+            name="access_key"
+            value="1cee799c-da0c-4e73-aa4d-81a6f896a1b6">
+
+          <input
+            type="hidden"
+            name="subject"
+            value="New Contact Form Message - SHOE HUB">
+
+          <input
+            type="hidden"
+            name="from_name"
+            value="SHOE HUB Website">
+
+
+          <div class="form-group">
+            <label for="userName">
+              <i class="fa-regular fa-user"></i>
+              Your First Name
+            </label>
+
+            <input
+              type="text"
+              id="userName"
+              name="name"
+              placeholder="Your Name"
+              required>
+          </div>
+
+
+          <div class="form-group">
+            <label for="userEmail">
+              <i class="fa-regular fa-envelope"></i>
+              Email Address
+            </label>
+
+            <input
+              type="email"
+              id="userEmail"
+              name="email"
+              placeholder="Your Email"
+              required>
+          </div>
+
+
+          <div class="form-group">
+            <label for="userSubject">
+              <i class="fa-regular fa-bookmark"></i>
+              Subject
+            </label>
+
+            <input
+              type="text"
+              id="userSubject"
+              name="user_subject"
+              placeholder="Subject"
+              required>
+          </div>
+
+
+          <div class="form-group">
+            <label for="userMessage">
+              <i class="fa-regular fa-comment-dots"></i>
+              Message
+            </label>
+
+            <textarea
+              id="userMessage"
+              name="message"
+              placeholder="Your Message"
+              rows="5"
+              required></textarea>
+          </div>
+
+
+          <button
+            type="submit"
+            class="btn btn-primary btn-block">
+
+            <i class="fa-solid fa-paper-plane"></i>
+            Send Message
+
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ==================== 5. FOOTER ==================== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <!-- Brand Info -->
+        <div class="footer-col brand-col">
+          <div class="footer-logo">
+            <i class="fa-solid fa-shoe-prints"></i> SHOE HUB
+          </div>
+          <p>Cute, comfortable, and affordable shoes and sandals for girls and boys. Making every step memorable.</p>
+          <div class="social-links">
+            <a href="#home" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#home" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#home" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            <a href="#home" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">All Products</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Footwear Categories -->
+        <div class="footer-col">
+          <h4>Shop by Category</h4>
+          <ul class="footer-links">
+            <li><a href="#products" class="footer-filter-link" data-filter="girls">Girls Collection</a></li>
+            <li><a href="#products" class="footer-filter-link" data-filter="boys">Boys Collection</a></li>
+            <li><a href="#products" class="footer-filter-link" data-filter="shoes">Kids Shoes</a></li>
+            <li><a href="#products" class="footer-filter-link" data-filter="sandals">Kids Sandals</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Care -->
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <ul class="footer-links">
+            <li><a href="#about">Size Guide</a></li>
+            <li><a href="#about">Shipping Policy</a></li>
+            <li><a href="#about">30-Day Returns</a></li>
+            <li><a href="#contact">Help & FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+      <p>2026 SHOE HUB. All rights reserved. Created with care for student project.</p>
+      </div>
+    </div>
+  </footer>
+
+    <!-- ==================== SHOPPING CART MODAL ==================== -->
+  <div class="cart-modal-backdrop" id="cartModalBackdrop">
+    <div class="cart-modal" id="cartModal">
+
+      <div class="cart-modal-header">
+        <h3><i class="fa-solid fa-bag-shopping"></i> Your Cart</h3>
+        <button class="modal-close-btn" id="closeCartModal" aria-label="Close cart">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="cart-modal-body">
+        <div class="empty-cart-state" id="emptyCartState">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <p>Your cart is empty.</p>
+          <button class="btn btn-primary btn-sm" id="shopNowCartBtn">
+            <i class="fa-solid fa-shoe-prints"></i> Shop Now
+          </button>
+        </div>
+        <div id="cartItemsList"></div>
+      </div>
+
+      <div class="cart-modal-footer">
+        <div class="cart-total-row">
+          <span>Subtotal:</span>
+          <strong id="cartSubtotal">0 PKR</strong>
+        </div>
+        <button class="btn btn-primary btn-block" id="checkoutBtn">
+          <i class="fa-solid fa-lock"></i> Checkout
+        </button>
+      </div>
+
+    </div>
+  </div>
+    <!-- ==================== BUY NOW MODAL ==================== -->
+  <div class="buy-modal-backdrop" id="buyModalBackdrop">
+    <div class="buy-modal">
+
+      <div class="buy-modal-header">
+        <h3><i class="fa-solid fa-bolt"></i> Quick Checkout</h3>
+        <button class="modal-close-btn" id="closeBuyModal" aria-label="Close checkout">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="buy-modal-body">
+        <div class="buy-item-preview">
+          <i class="fa-solid fa-shoe-prints preview-icon"></i>
+          <div>
+            <strong id="buyItemName">Item</strong><br>
+            <span class="buy-price" id="buyItemPrice">0 PKR</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="buyCustomerName">
+            <i class="fa-regular fa-user"></i>
+            Your Name
+          </label>
+          <input type="text" id="buyCustomerName" placeholder="Your full name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="buyCustomerAddress">
+            <i class="fa-solid fa-location-dot"></i>
+            Delivery Address
+          </label>
+          <textarea id="buyCustomerAddress" rows="3" placeholder="House no, street, city" required></textarea>
+        </div>
+
+        <button class="btn btn-primary btn-block" id="confirmBuyBtn">
+          <i class="fa-solid fa-circle-check"></i> Confirm Order
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div class="toast-notification" id="toastNotification">
+    <i class="fa-solid fa-circle-check toast-icon"></i>
+    <span class="toast-message" id="toastMessage">Item added to cart!</span>
+  </div>
+
+  <!-- JavaScript File -->
+ <script src="ecommerce.js"></script>
+</body>
+</html>
